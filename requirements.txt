@@ -1,0 +1,7 @@
+crewai
+openai
+qdrant-client
+sentence-transformers
+python-dotenv
+pymupdf
+mcp
