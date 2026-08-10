@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 pypdf
 sentence-transformers
 qdrant-client
@@ -6,3 +7,12 @@ python-dotenv
 psycopg2-binary
 crewai
 mcp   
+=======
+crewai
+openai
+qdrant-client
+sentence-transformers
+python-dotenv
+pymupdf
+mcp
+>>>>>>> c55c29d72c1112559ee51c60da68f74c154fbec2
