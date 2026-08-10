@@ -1,0 +1,8 @@
+pypdf
+sentence-transformers
+qdrant-client
+azure-openai
+python-dotenv
+psycopg2-binary
+crewai
+mcp   
